@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" version="2.21">
+	<Report uuid="c830fd6b-34da-4302-8d8c-752da817ca21">
+		<InternalInfo>
+			<xr:GeneratedType name="ReportObject.РегламентированныйОтчет6_НДФЛ" category="Object">
+				<xr:TypeId>f6d19b90-eb42-4d17-8b5a-f21b2fb62055</xr:TypeId>
+				<xr:ValueId>80c0da3d-6c63-45ef-991d-b7ae70b5ba86</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.РегламентированныйОтчет6_НДФЛ" category="Manager">
+				<xr:TypeId>ba78a1dc-e661-40f6-b4a6-97385ff74699</xr:TypeId>
+				<xr:ValueId>3d6cb989-69b8-4384-80cd-e5bbae876813</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>РегламентированныйОтчет6_НДФЛ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>356a5b35-c94b-4fcb-a412-06c274fb91c0</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Report>
+</MetaDataObject>

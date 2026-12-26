@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Rights xmlns="http://v8.1c.ru/8.2/roles" version="2.21">
+	<setForNewObjects>false</setForNewObjects>
+	<setForAttributesByDefault>false</setForAttributesByDefault>
+	<independentRightsOfChildObjects>false</independentRightsOfChildObjects>
+	<object>
+		<name>HTTPService.LA_Документы.URLTemplate.Справочники.Method.Создать</name>
+		<right><name>Use</name><value>true</value></right>
+	</object>
+	<object>
+		<name>HTTPService.LA_Документы.URLTemplate.ИзменитьЭлемент.Method.Записать</name>
+		<right><name>Use</name><value>true</value></right>
+	</object>
+	<object>
+		<name>HTTPService.LA_Документы.URLTemplate.ПометкаЭлемента.Method.Записать</name>
+		<right><name>Use</name><value>true</value></right>
+	</object>
+</Rights>

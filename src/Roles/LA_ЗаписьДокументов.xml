@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" version="2.21">
+	<Role uuid="ecb61f28-2705-4db4-b3a0-80225eb08cdc">
+		<Properties>
+			<Name>LA_ЗаписьДокументов</Name>
+			<Synonym/>
+			<Comment/>
+		</Properties>
+	</Role>
+</MetaDataObject>

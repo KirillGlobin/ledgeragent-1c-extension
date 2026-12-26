@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" version="2.21">
+	<Report uuid="99e03901-48ef-4f6c-88d1-1b0b19ea250e">
+		<InternalInfo>
+			<xr:GeneratedType name="ReportObject.РегламентированныйОтчетПрибыль" category="Object">
+				<xr:TypeId>713fd58a-47cb-48c2-b50a-8da733b657b7</xr:TypeId>
+				<xr:ValueId>8745455c-17cc-4ff5-bcb3-cc989905a89d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.РегламентированныйОтчетПрибыль" category="Manager">
+				<xr:TypeId>8b1ecc16-4e8d-4c40-a330-95c918d19c04</xr:TypeId>
+				<xr:ValueId>86f21532-5b61-4c9f-b3ab-57192db0573a</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>РегламентированныйОтчетПрибыль</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>6efbbc9f-1773-4ad1-b66b-18d97fcf5147</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Report>
+</MetaDataObject>
